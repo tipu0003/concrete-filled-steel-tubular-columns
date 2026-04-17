@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "n_jobs": 27,
+  "rows_clean": 2276,
+  "rows_dev": 2184,
+  "rows_holdout": 92,
+  "gpu_detected": true,
+  "tables_xlsx": "C:\\Users\\rupes\\OneDrive - rimanm\\Research_Collaboration_Work\\Own Papers\\April 2026\\Asian Journal\\Research\\outputs_part1\\tables\\part1_tables.xlsx",
+  "clean_csv": "C:\\Users\\rupes\\OneDrive - rimanm\\Research_Collaboration_Work\\Own Papers\\April 2026\\Asian Journal\\Research\\outputs_part1\\data\\cfst_cleaned_part1.csv"
+}
